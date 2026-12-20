@@ -45,6 +45,8 @@ Software Engineer | Backend | Computer Vision | Industrial Systems
 - [Ultimate Docker: From Zero to Deploy](https://www.udemy.com/certificate/UC-173f322d-7549-4a8d-be97-e74c8ccc2a0b/) by ***Nicolas Schurmann***
 
 - [GIT + GitHub: A complete version control from zero](https://www.udemy.com/certificate/UC-525a59cf-934e-4521-a5a9-2737664e0cea/) by ***Fernando Herrera***
+
+- [Video Game Development Course with Unity 2021](https://www.udemy.com/certificate/UC-122ea557-2869-4276-9b7c-48a4642f9777/) by ***Juan Gabriel Gomila***
   
 **Microsoft**
 - [Generative AI Fundamentals by Microsoft](https://drive.google.com/file/d/1oBQkf6ptdZjOsub5FRCPq47cIpp54otL/view?usp=drive_link)
